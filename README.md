@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I am Taylor Lautz
 
-<!--
-**tlautz33/tlautz33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst with a background in marketing analytics and
 
-Here are some ideas to get you started:
+## Skills
+* SQL
+* Python
+* Tableau
+* Power BI
+* Alteryx
+* Google Looker Studio
+* R
+* SAS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+* CompTIA Security+ (in progress)
+* MOS Excel Associate
+
+## Interests
+* Cybersecurity
+* Intelligence
+* Behavior Analytics
