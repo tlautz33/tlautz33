@@ -1,6 +1,6 @@
 ## Hi, I am Taylor Lautz
 
-Data Analyst with a background in marketing analytics and
+Data Analyst with a background in marketing analytics and cybersecurity
 
 ## Skills
 * SQL
